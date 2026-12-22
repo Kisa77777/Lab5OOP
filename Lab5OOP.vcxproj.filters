@@ -15,7 +15,10 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Lab5OOP.cpp">
+    <ClCompile Include="01_VirtualMethods.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="02_TypeChecking.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>
